@@ -61,14 +61,14 @@ export default function CountdownPage() {
           textTransform: 'uppercase', color: 'var(--rose)',
           marginBottom: 16, fontFamily: 'var(--font-body)',
         }}>
-          {isBirthday ? '🎉 Today is the day!' : 'Counting down to'}
+          Our Beautiful Journey Since ❤️
         </p>
 
         <h2 className="serif-title" style={{
           fontSize: 'clamp(28px, 5vw, 44px)',
           color: 'var(--ink)', marginBottom: 48,
         }}>
-          {isBirthday ? 'Happy Birthday Akka! 🎂' : 'July 5 — Akka\'s Birthday 🎂'}
+          October 24, 2025 ❤️
         </h2>
 
         {isBirthday ? (

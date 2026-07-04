@@ -128,7 +128,7 @@ export default function FinalePage() {
                 <img
                   src="/images/akka10.jpg"
                   alt="Akka"
-                  style={{ width: '100%', height: '154%', objectFit: 'fill' }}
+                  style={{ width: '100%', height: '100%', objectFit: 'fill' }}
                   onError={e => { e.target.style.display = 'none' }}
                 />
               </motion.div>

@@ -74,7 +74,7 @@ export default function MemoryReelPage() {
             transition={{ duration: 0.9, ease: 'easeInOut' }}
             style={{
               position: 'absolute', inset: 0,
-              width: '100%', height: '200%',
+              width: '90%', height: '200%',
             }}
           >
             <img
@@ -82,7 +82,8 @@ export default function MemoryReelPage() {
               alt=""
               style={{
                 width: '100%', height: '100%',
-                objectFit: 'cover',
+                objectFit: 'contain',
+                background: '#000',
                 filter: 'brightness(0.55)',
               }}
               onError={e => { e.target.style.background = '#1a0a38' }}

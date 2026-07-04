@@ -56,7 +56,7 @@ const MEMORIES = [
   title: "A Bond Beyond Words 💖",
   text: "Some relationships cannot be explained with words. They are felt with the heart, and ours is one of them.",
   tag: "Forever Bond",
-  imgHeight: '240%',
+  imgHeight: '150%',
 },
 {
   img: "/images/akka9.jpg",
